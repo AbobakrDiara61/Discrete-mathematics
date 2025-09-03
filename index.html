@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css" />
+        <title>Discrete Mathmatics</title>
+    </head>
+    <body>
+        <main class="container">
+            <div class="result-wrapper">
+                <h1>Discrete Math</h1>
+                <h2 class="result">Ready to calculate...</h2>
+            </div>
+            <ul class="menu">
+                <li>
+                    <div class="input-wrapper">
+                        <input type="text" id="cipher-msg" placeholder="Enter msg to encrypt/decrypt"/>
+                    </div>
+                    <h3>Cipher Encryption</h3>
+                    <button class="main-btn" id="encrypt"><i class="fa-solid fa-user-secret"></i> Encrypt</button>
+                    <button class="main-btn" id="decrypt"><i class="fa-solid fa-eye"></i> Decrypt</button>
+                </li>
+                <li>
+                    <div class="row">
+                        <div class="input-wrapper">
+                            <input type="number" id="prime-num1" placeholder="1st num"/>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="number" id="prime-num2" placeholder="2rd num"/>
+                        </div>
+                    </div>
+                    <h3>Check if two numbers are relatively prime</h3>
+                    <button class="main-btn" id="relatively-prime-btn">
+                        Check
+                    </button>
+                </li>
+                <li>
+                    <div class="input-wrapper">
+                        <input type="text" id="prime-num" placeholder="Enter Number"/>
+                    </div>
+                    <h3>Prime Number</h3>
+                    <button class="main-btn" id="prime-btn">Check</button>
+                </li>
+                <li>
+                    <div class="row">
+                        <div class="input-wrapper">
+                            <input type="number" id="mod-a" placeholder="a"/>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="number" id="mod-b" placeholder="b"/>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="number" id="mod-m" placeholder="m"/>
+                        </div>
+                    </div>
+                    <h3>Remainder of a^b mod m</h3>
+                    <button class="main-btn" id="mod-btn">Calculate</button>
+                </li>
+                <li>
+                    <div class="row">
+                        <div class="input-wrapper">
+                            <input type="number" id="base" placeholder="base"/>
+                        </div>
+                        <div class="input-wrapper">
+                            <input type="number" id="exponent" placeholder="exponent"/>
+                        </div>
+                    </div>
+                    <h3>Last digit of base^exponent</h3>
+                    <button class="main-btn" id="digit-btn">Get</button>
+                </li>
+            </ul>
+        </main>
+        <footer>
+            <p><i class="fa-solid fa-copyright"></i> 2025 made by <span><a href="https://github.com/AbobakrDiara61">Mohamed Abobakr</a></span> </p>
+            <ul class="social-icons">
+                <li><a href="https://www.linkedin.com/in/muhammad-abobakr-970338343/" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
+                <li><a href="https://github.com/AbobakrDiara61" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+                <li><a href="https://www.facebook.com/MuhammadDiara61/" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
+                <li><a href="https://twitter.com/AbobakrDiara" target="_blank"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="https://www.instagram.com/abobakrdiara/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            </ul>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
