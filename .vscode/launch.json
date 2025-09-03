@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/Front-End/Js Applications/Discrete",
-      "program": "d:/Front-End/Js Applications/Discrete/build/Debug/outDebug",
+      "cwd": "d:/Batch 61/Fundamentals",
+      "program": "d:/Batch 61/Fundamentals/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [

@@ -9,69 +9,90 @@
         <title>Discrete Mathmatics</title>
     </head>
     <body>
-        <main class="container">
-            <div class="result-wrapper">
-                <h1>Discrete Math</h1>
-                <h2 class="result">Ready to calculate...</h2>
+        <main>
+            <div class="container">
+                <div class="result-wrapper">
+                    <h1>Discrete Math</h1>
+                    <h2 class="result">Ready to calculate...</h2>
+                </div>
+                <ul class="menu">
+                    <li>
+                        <div class="col">
+                            <div class="input-wrapper">
+                                <input type="text" id="cipher-msg" placeholder="Enter msg to encrypt/decrypt"/>
+                            </div>
+                            <div class="row">
+                                <div class="input-wrapper">
+                                    <input type="number" id="cipher-a" placeholder="a" value="3"/>
+                                </div>
+                                <div class="input-wrapper">
+                                    <input type="number" id="cipher-b" placeholder="b" value="9"/>
+                                </div>
+                            </div>
+                            <div class="input-wrapper">
+                                <input 
+                                    type="number" 
+                                    id="cipher-modulus" 
+                                    placeholder="Enter modulus"
+                                    data-tooltip="Enter modulus (26 for A-Z or 36 for A-Z, 0-9)"
+                                    value="26"
+                                />
+                            </div>
+                        </div>
+                        <h3>Cipher Encryption</h3>
+                        <button class="main-btn" id="encrypt"><i class="fa-solid fa-user-secret"></i> Encrypt</button>
+                        <button class="main-btn" id="decrypt"><i class="fa-solid fa-eye"></i> Decrypt</button>
+                    </li>
+                    <li>
+                        <div class="row">
+                            <div class="input-wrapper">
+                                <input type="number" id="prime-num1" placeholder="1st num"/>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="number" id="prime-num2" placeholder="2rd num"/>
+                            </div>
+                        </div>
+                        <h3>Check if two numbers are relatively prime</h3>
+                        <button class="main-btn" id="relatively-prime-btn">
+                            Check
+                        </button>
+                    </li>
+                    <li>
+                        <div class="input-wrapper">
+                            <input type="text" id="prime-num" placeholder="Enter Number"/>
+                        </div>
+                        <h3>Prime Number</h3>
+                        <button class="main-btn" id="prime-btn">Check</button>
+                    </li>
+                    <li id="remainder">
+                        <div class="row">
+                            <div class="input-wrapper">
+                                <input type="number" class="base" placeholder="a"/>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="number" class="exponent" placeholder="b"/>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="number" id="mod" placeholder="m"/>
+                            </div>
+                        </div>
+                        <h3>Remainder of a^b mod m</h3>
+                        <button class="main-btn" id="mod-btn">Calculate</button>
+                    </li>
+                    <li id="last-digit">
+                        <div class="row">
+                            <div class="input-wrapper">
+                                <input type="number" class="base" placeholder="base"/>
+                            </div>
+                            <div class="input-wrapper">
+                                <input type="number" class="exponent" placeholder="exponent"/>
+                            </div>
+                        </div>
+                        <h3>Last digit of base^exponent</h3>
+                        <button class="main-btn" id="digit-btn">Get</button>
+                    </li>
+                </ul>
             </div>
-            <ul class="menu">
-                <li>
-                    <div class="input-wrapper">
-                        <input type="text" id="cipher-msg" placeholder="Enter msg to encrypt/decrypt"/>
-                    </div>
-                    <h3>Cipher Encryption</h3>
-                    <button class="main-btn" id="encrypt"><i class="fa-solid fa-user-secret"></i> Encrypt</button>
-                    <button class="main-btn" id="decrypt"><i class="fa-solid fa-eye"></i> Decrypt</button>
-                </li>
-                <li>
-                    <div class="row">
-                        <div class="input-wrapper">
-                            <input type="number" id="prime-num1" placeholder="1st num"/>
-                        </div>
-                        <div class="input-wrapper">
-                            <input type="number" id="prime-num2" placeholder="2rd num"/>
-                        </div>
-                    </div>
-                    <h3>Check if two numbers are relatively prime</h3>
-                    <button class="main-btn" id="relatively-prime-btn">
-                        Check
-                    </button>
-                </li>
-                <li>
-                    <div class="input-wrapper">
-                        <input type="text" id="prime-num" placeholder="Enter Number"/>
-                    </div>
-                    <h3>Prime Number</h3>
-                    <button class="main-btn" id="prime-btn">Check</button>
-                </li>
-                <li>
-                    <div class="row">
-                        <div class="input-wrapper">
-                            <input type="number" id="mod-a" placeholder="a"/>
-                        </div>
-                        <div class="input-wrapper">
-                            <input type="number" id="mod-b" placeholder="b"/>
-                        </div>
-                        <div class="input-wrapper">
-                            <input type="number" id="mod-m" placeholder="m"/>
-                        </div>
-                    </div>
-                    <h3>Remainder of a^b mod m</h3>
-                    <button class="main-btn" id="mod-btn">Calculate</button>
-                </li>
-                <li>
-                    <div class="row">
-                        <div class="input-wrapper">
-                            <input type="number" id="base" placeholder="base"/>
-                        </div>
-                        <div class="input-wrapper">
-                            <input type="number" id="exponent" placeholder="exponent"/>
-                        </div>
-                    </div>
-                    <h3>Last digit of base^exponent</h3>
-                    <button class="main-btn" id="digit-btn">Get</button>
-                </li>
-            </ul>
         </main>
         <footer>
             <p><i class="fa-solid fa-copyright"></i> 2025 made by <span><a href="https://github.com/AbobakrDiara61">Mohamed Abobakr</a></span> </p>
